@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Achmad Haidar Wijaya – Portofolio XI TKJ 1 SMKN 1 Blitar</title>
+  <meta name="description" content="Portofolio Achmad Haidar Wijaya, siswa kelas XI TKJ 1 SMKN 1 Blitar. Jaringan komputer, administrasi server, dan pengembangan web." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <noscript><style>[data-type]::before{content:attr(data-type)}</style></noscript>
+</head>
+<body>
+
+  <!-- Canvas animasi hujan salju di latar belakang -->
+  <canvas id="snowCanvas" class="snow-canvas" aria-hidden="true"></canvas>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="nav" id="nav">
+    <a href="#home" class="brand" aria-label="Kembali ke atas">
+      <span class="brand-mark">H</span>
+      <span class="brand-name">HAIDAR</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Menu utama">
+      <a href="#home" class="active">Home</a>
+      <a href="#work">Work</a>
+      <a href="#skills">What I Can Do</a>
+      <a href="#about">About</a>
+      <a href="#trainings">Trainings</a>
+      <a href="#certificates">Achievement &amp; Certificates</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti tema terang/gelap">
+        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a href="#contact" class="btn-hire">Hire Me</a>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <!-- Kartu teknologi melayang -->
+      <div class="tiles" id="tiles" aria-hidden="true">
+        <div class="tile" style="--x:3%;  --y:55%; --r:-8deg;  --d:0s;   --z:.6"><i style="--c:#e44d26">5</i><span>HTML</span></div>
+        <div class="tile hide-sm" style="--x:25%; --y:13%;  --r:5deg;   --d:-1s;  --z:.9"><i style="--c:#2965f1">3</i><span>CSS</span></div>
+        <div class="tile" style="--x:31%; --y:57%; --r:-4deg;  --d:-2s;  --z:1.2"><i style="--c:#16c2a3">⌘</i><span>Linux</span></div>
+        <div class="tile hide-sm" style="--x:14%; --y:56%; --r:7deg;   --d:-3s;  --z:.8"><i style="--c:#f05032">⑂</i><span>Git</span></div>
+        <div class="tile hide-sm" style="--x:4%;  --y:70%; --r:-6deg;  --d:-1.5s;--z:.5"><i style="--c:#8b93a8">◉</i><span>GitHub</span></div>
+        <div class="tile hide-sm" style="--x:17%; --y:70%; --r:6deg;   --d:-2.5s;--z:1.1"><i style="--c:#e57000">▣</i><span>Proxmox</span></div>
+
+        <div class="tile" style="--x:62%; --y:13%;  --r:6deg;   --d:-.5s; --z:.8"><i style="--c:#7a5cff">⌥</i><span>Mikrotik</span></div>
+        <div class="tile" style="--x:74%; --y:24%; --r:-5deg;  --d:-1.8s;--z:1.2"><i style="--c:#1ba0d7">⌁</i><span>Cisco PT</span></div>
+        <div class="tile" style="--x:86%; --y:13%;  --r:8deg;   --d:-2.2s;--z:.7"><i style="--c:#2fa1f0">{ }</i><span>VS Code</span></div>
+        <div class="tile hide-sm" style="--x:65%; --y:40%; --r:-7deg;  --d:-3.2s;--z:1"><i style="--c:#00c4cc">C</i><span>Canva</span></div>
+        <div class="tile hide-sm" style="--x:86%; --y:42%; --r:5deg;   --d:-.8s; --z:.9"><i style="--c:#ff7a59">◈</i><span>Wireshark</span></div>
+        <div class="tile hide-sm" style="--x:75%; --y:62%; --r:7deg;   --d:-2.8s;--z:1.2"><i style="--c:#f7df1e;--ink:#111">JS</i><span>JavaScript</span></div>
+      </div>
+
+      <div class="hero-photo is-revealable" id="heroPhoto" tabindex="0" aria-label="Tekan dan geser untuk melihat foto kedua">
+        <img class="hero-img hero-img-1" src="assets/img/foto.png" alt="Foto formal Achmad Haidar Wijaya mengenakan jas hitam" width="1001" height="1134" fetchpriority="high" />
+        <div class="hero-reveal" id="heroReveal" aria-hidden="true">
+          <img class="hero-img hero-img-2" src="assets/img/foto-alt.png" alt="" width="1001" height="1134" />
+        </div>
+      </div>
+
+      <h1 class="hero-name">
+        <span class="sr-only">Achmad </span>
+        <span class="n-first">Haidar</span>
+        <span class="n-last">Wijaya</span>
+      </h1>
+
+      <div class="hero-meta">
+        <p class="hero-role">Siswa Teknik Komputer &amp; Jaringan</p>
+        <p class="hero-school">Kelas XI TKJ 1, SMKN 1 Blitar</p>
+      </div>
+
+      <a href="#work" class="scroll-hint">
+        <span>Scroll to explore</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="cert-head">
+          <div>
+            <p class="eyebrow">Work &bull; Gallery</p>
+            <h2 class="h2" data-type="Galeri Project"></h2>
+          </div>
+          <div class="cert-ctrl">
+            <span class="counter" id="pCount">01 / 04</span>
+            <div class="dots" id="pDots"></div>
+            <button class="round-btn" id="pPrev" type="button" aria-label="Project sebelumnya">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="round-btn" id="pNext" type="button" aria-label="Project berikutnya">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="work work-coverflow">
+          <article class="proj-card" id="projCard" aria-live="polite">
+            <span class="proj-tag" id="pTag"></span>
+            <h3 id="pTitle"></h3>
+            <p id="pDesc"></p>
+            <ul class="chips" id="pTech"></ul>
+            <a href="#" class="btn-light" id="pLink">Detail Project
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <div class="stage proj-stack" id="stage" aria-roledescription="carousel" aria-label="Galeri project"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHAT I CAN DO ================= -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <p class="eyebrow">My Capabilities</p>
+        <h2 class="h2" data-type="Apa yang Bisa Saya Kerjakan"></h2>
+
+        <div class="skills">
+          <div class="toolbox">
+            <div class="tool-grid" id="toolGrid">
+              <button class="tool" type="button" data-name="Mikrotik RouterOS" data-info="Konfigurasi router, firewall, hotspot, queue"><i style="--c:#7a5cff">⌥</i></button>
+              <button class="tool" type="button" data-name="Cisco Packet Tracer" data-info="Simulasi topologi, VLAN, routing"><i style="--c:#1ba0d7">⌁</i></button>
+              <button class="tool" type="button" data-name="Linux (Debian)" data-info="Administrasi server via CLI"><i style="--c:#16c2a3">⌘</i></button>
+              <button class="tool" type="button" data-name="Proxmox / VirtualBox" data-info="Virtualisasi dan lab server"><i style="--c:#e57000">▣</i></button>
+              <button class="tool" type="button" data-name="Wireshark" data-info="Analisis dan troubleshooting paket"><i style="--c:#ff7a59">◈</i></button>
+              <button class="tool" type="button" data-name="Windows Server" data-info="Active Directory, DNS, DHCP"><i style="--c:#3b9bff">⊞</i></button>
+              <button class="tool" type="button" data-name="HTML" data-info="Struktur halaman web"><i style="--c:#e44d26">5</i></button>
+              <button class="tool" type="button" data-name="CSS" data-info="Tampilan dan layout responsif"><i style="--c:#2965f1">3</i></button>
+              <button class="tool" type="button" data-name="JavaScript" data-info="Interaksi dan logika di sisi browser"><i style="--c:#f7df1e;--ink:#111">JS</i></button>
+              <button class="tool" type="button" data-name="Git &amp; GitHub" data-info="Version control dan dokumentasi project"><i style="--c:#f05032">⑂</i></button>
+              <button class="tool" type="button" data-name="VS Code" data-info="Editor kode harian"><i style="--c:#2fa1f0">{ }</i></button>
+              <button class="tool" type="button" data-name="Canva" data-info="Desain poster, banner, dan presentasi"><i style="--c:#00c4cc">C</i></button>
+            </div>
+            <p class="tool-info" id="toolInfo" aria-live="polite">Arahkan kursor ke ikon untuk melihat detail teknologi dan tools.</p>
+          </div>
+
+          <div class="cap-card">
+            <span class="cap-num">01</span>
+            <span class="cap-label">Network &amp; Infrastructure</span>
+            <h3>Merancang dan mengonfigurasi jaringan</h3>
+            <p>Membangun jaringan dari kabel UTP sampai konfigurasi router, mulai dari pengalamatan IP hingga pembagian VLAN dan pengaturan bandwidth.</p>
+            <ul class="chips">
+              <li>Subnetting &amp; IP Addressing</li>
+              <li>VLAN &amp; Inter-VLAN</li>
+              <li>Static &amp; Dynamic Routing</li>
+              <li>Mikrotik</li>
+              <li>Hotspot &amp; Bandwidth</li>
+              <li>Crimping UTP</li>
+              <li>Troubleshooting</li>
+            </ul>
+          </div>
+
+          <div class="cap-card">
+            <span class="cap-num">02</span>
+            <span class="cap-label">Server &amp; Web Basics</span>
+            <h3>Mengelola server dan membuat halaman web</h3>
+            <p>Menyiapkan layanan dasar di server Linux, lalu menampilkannya lewat halaman web sederhana yang rapi dan responsif.</p>
+            <ul class="chips">
+              <li>Debian Server</li>
+              <li>DNS &amp; DHCP</li>
+              <li>Web Server</li>
+              <li>Firewall Dasar</li>
+              <li>Virtualisasi</li>
+              <li>HTML &amp; CSS</li>
+              <li>JavaScript Dasar</li>
+              <li>Desain Canva</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="wrap about">
+        <div class="about-main">
+          <p class="eyebrow">About Me</p>
+          <h2 class="h2 two-tone">
+            <span data-type="Siswa TKJ yang suka"></span>
+            <span class="dim" data-type="membangun dan memperbaiki jaringan" data-delay="750"></span>
+          </h2>
+
+          <div class="profile">
+            <img class="avatar" src="assets/img/foto.png" alt="Achmad Haidar Wijaya" width="64" height="64" />
+            <div class="profile-id">
+              <p class="profile-name">ACHMAD HAIDAR WIJAYA
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-label="Terverifikasi"><path d="M12 2 9.6 4.2 6.4 4l-.8 3.1L3 9l1.6 2.8L3.8 15l3 1.2L8 19.2l3.2-.4L12 22l1.8-3.2 3.2.4 1.2-3-.4-3.2L20 9l-2.6-1.9L16.6 4l-3.2.2z"/><path d="m8.7 12 2.2 2.2 4.4-4.5" stroke="var(--bg)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </p>
+              <p class="profile-role">Siswa XI TKJ 1 &bull; SMKN 1 Blitar</p>
+            </div>
+            <dl class="stats">
+              <div><dt>Projects</dt><dd><span data-count="4">0</span>+</dd></div>
+              <div><dt>Certificates</dt><dd><span data-count="4">0</span></dd></div>
+              <div><dt>Graduated</dt><dd>2028</dd></div>
+            </dl>
+          </div>
+
+          <p class="about-text">Saya Achmad Haidar Wijaya, siswa kelas XI jurusan Teknik Komputer dan Jaringan (TKJ) di SMKN 1 Blitar. Saya tertarik pada dunia jaringan: dari merakit kabel dan mengonfigurasi router Mikrotik, sampai menyiapkan server Linux dan menguji koneksi antar perangkat.</p>
+          <p class="about-text">Di luar jaringan, saya belajar membuat halaman web dengan HTML, CSS, dan JavaScript supaya hasil praktik bisa didokumentasikan dengan rapi. Saya senang belajar hal baru, terbiasa mencari akar masalah, dan nyaman bekerja dalam tim.</p>
+
+          <div class="about-cta">
+            <a href="cv-haidar.pdf" class="btn-light" download>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
+              Download CV
+            </a>
+            <a href="#work" class="btn-ghost">Lihat Project
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+          </div>
+
+          <ul class="now">
+            <li><b>Sedang dibuat</b><span>Topologi jaringan sekolah di Packet Tracer</span></li>
+            <li><b>Dieksplorasi</b><span>Mikrotik, firewall, dan keamanan jaringan</span></li>
+            <li><b>Dipelajari</b><span>Linux server dan otomasi dengan skrip</span></li>
+          </ul>
+        </div>
+
+        <aside class="traits" aria-label="Karakter">
+          <div class="trait"><small>Trait</small><b>Problem Solver</b></div>
+          <div class="trait"><small>Trait</small><b>Fast Learner</b></div>
+          <div class="trait"><small>Trait</small><b>Team Player</b></div>
+          <div class="trait"><small>Trait</small><b>Teliti</b></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= TRAININGS ================= -->
+    <section class="section" id="trainings">
+      <div class="wrap">
+        <p class="eyebrow">Trainings &bull; Learning Path</p>
+        <h2 class="h2" data-type="Pelatihan & Pembelajaran"></h2>
+
+        <ol class="timeline">
+          <li>
+            <time>2026</time>
+            <div>
+              <h3>Praktik Jaringan Mikrotik</h3>
+              <p>Dasar RouterOS: pengalamatan IP, DHCP server, NAT, hotspot, dan manajemen bandwidth dengan Winbox.</p>
+              <ul class="chips"><li>Mikrotik</li><li>Winbox</li><li>NAT</li></ul>
+            </div>
+          </li>
+          <li>
+            <time>2026</time>
+            <div>
+              <h3>Simulasi Topologi di Cisco Packet Tracer</h3>
+              <p>Merancang topologi, membuat VLAN, dan menghubungkan antar VLAN lewat router.</p>
+              <ul class="chips"><li>Packet Tracer</li><li>VLAN</li><li>Routing</li></ul>
+            </div>
+          </li>
+          <li>
+            <time>2025</time>
+            <div>
+              <h3>Dasar Jaringan Komputer &amp; Perakitan Kabel</h3>
+              <p>Model OSI/TCP-IP, subnetting, dan praktik crimping kabel UTP straight dan crossover.</p>
+              <ul class="chips"><li>OSI</li><li>Subnetting</li><li>UTP</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= ACHIEVEMENT & CERTIFICATES ================= -->
+    <section class="section" id="certificates">
+      <div class="wrap">
+        <div class="cert-head">
+          <div>
+            <p class="eyebrow">Achievement &amp; Certificates</p>
+            <h2 class="h2" data-type="Achievement & Certificates"></h2>
+            <p class="lead">Dokumentasi sertifikat uji kompetensi keahlian dan penghargaan lomba.</p>
+          </div>
+          <div class="cert-ctrl">
+            <span class="counter" id="cCount">01 / 04</span>
+            <button class="round-btn" id="cPrev" type="button" aria-label="Sertifikat sebelumnya">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="round-btn" id="cNext" type="button" aria-label="Sertifikat berikutnya">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="cert-showcase">
+          <article class="proj-card cert-info" id="certCard" aria-live="polite">
+            <span class="proj-tag" id="cTag"></span>
+            <h3 id="cTitle"></h3>
+            <p id="cSub"></p>
+            <small class="cert-hint">Klik sertifikat di tengah untuk memperbesar</small>
+          </article>
+
+          <div class="cert-stack" id="certStack" aria-roledescription="carousel" aria-label="Galeri sertifikat"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h2 class="h2 big" data-type="Ayo berkolaborasi."></h2>
+        <p class="lead">Terbuka untuk magang (PKL), proyek jaringan, dan kolaborasi belajar. Hubungi saya lewat salah satu kanal di bawah.</p>
+
+        <div class="contact-links">
+          <a class="btn-light" href="mailto:haidarwijaya2009@gmail.com">Kirim Email</a>
+          <a class="btn-ghost" href="https://wa.me/6281333688127" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn-ghost" href="https://github.com/username" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn-ghost" href="https://www.instagram.com/hazelzse?exln=bDAxZjVpNjhxZTd0" target="_blank" rel="noopener">Instagram</a>
+        </div>
+
+        <div class="music-box" aria-label="Pemutar musik">
+          <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6EXKngefS01i0Wv7mM6GHM?utm_source=generator&si=b92efdfd71a84b95" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Achmad Haidar Wijaya. XI TKJ 1, SMKN 1 Blitar.</p>
+    <a href="#home">Kembali ke atas</a>
+  </footer>
+
+  <!-- Lightbox galeri -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto" hidden>
+    <button class="lb-close" id="lbClose" type="button" aria-label="Tutup">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <figure class="lb-fig">
+      <div class="lb-media" id="lbMedia"></div>
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Modal detail project -->
+  <div class="lightbox modal-proj" id="projModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle" hidden>
+    <div class="pm-box">
+      <button class="lb-close" id="pmClose" type="button" aria-label="Tutup detail project">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <img class="pm-img" id="pmImg" alt="" />
+      <span class="proj-tag" id="pmTag"></span>
+      <h3 id="pmTitle"></h3>
+      <p class="pm-desc" id="pmDesc"></p>
+      <div class="pm-meta">
+        <div>
+          <small>Keterangan</small>
+          <p id="pmLabel"></p>
+        </div>
+        <div>
+          <small>Teknologi</small>
+          <ul class="chips" id="pmTech"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
